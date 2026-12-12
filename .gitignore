@@ -21,3 +21,4 @@ mlartifacts/
 *.db-shm
 *.db-wal
 release/
+/reports/*.html
