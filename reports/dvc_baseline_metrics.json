@@ -1,0 +1,7 @@
+{
+  "roc_auc": 0.9608769716538015,
+  "f1": 0.8768267223382046,
+  "accuracy": 0.882,
+  "rejected_dummy": 1,
+  "final_test_evaluated": 0
+}

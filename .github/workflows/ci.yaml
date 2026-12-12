@@ -27,12 +27,21 @@ jobs:
           python -m pip install -r requirements-serving.txt
           python -m pip install pytest httpx PyYAML
           python -m pip install --no-deps -e .
+          python -m pip install -c requirements-serving.txt -r requirements-data.txt
 
       - name: Unit tests
         run: python -m pytest -q
 
       - name: Generate reproducible demo data
         run: python -m driftguard.generate_data
+
+      - name: Verify baseline data version
+        run: |
+          dvc add data/raw
+          git diff --exit-code -- data/raw.dvc
+
+      - name: Run isolated DVC training pipeline
+        run: dvc repro
 
       - name: Validate data contract
         run: python -m driftguard.validate_data

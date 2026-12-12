@@ -1,0 +1,14 @@
+stages:
+  baseline:
+    cmd: python scripts/dvc_baseline.py
+    deps:
+      - data/raw
+      - scripts/dvc_baseline.py
+      - src/driftguard/pipeline.py
+      - src/driftguard/validate_data.py
+      - requirements-serving.txt
+    outs:
+      - storage/dvc_baseline
+    metrics:
+      - reports/dvc_baseline_metrics.json:
+          cache: false

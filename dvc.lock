@@ -1,0 +1,36 @@
+schema: '2.0'
+stages:
+  baseline:
+    cmd: python scripts/dvc_baseline.py
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 2b36ad9c3f7e11500a0a72f88447e216.dir
+      size: 793431
+      nfiles: 1
+    - path: requirements-serving.txt
+      hash: md5
+      md5: d007570f264f4bfa928123eaab11b1c7
+      size: 126
+    - path: scripts/dvc_baseline.py
+      hash: md5
+      md5: 71e20f693908165bdcaa6713a07aa603
+      size: 1145
+    - path: src/driftguard/pipeline.py
+      hash: md5
+      md5: 3fd8547b3f1835a83b11002f3ca2fd1b
+      size: 7455
+    - path: src/driftguard/validate_data.py
+      hash: md5
+      md5: 6bce6d3a4df24a3b364953e1ad40daea
+      size: 3482
+    outs:
+    - path: reports/dvc_baseline_metrics.json
+      hash: md5
+      md5: 9c752de4675930d69400f342418193d4
+      size: 137
+    - path: storage/dvc_baseline
+      hash: md5
+      md5: c40555db070201b39a61236b7388009f.dir
+      size: 748902
+      nfiles: 7
