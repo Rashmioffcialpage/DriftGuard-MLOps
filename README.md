@@ -166,3 +166,47 @@ batch.
 
 Scheduled orchestration, DVC integration, automated registry-to-serving
 promotion, and cloud deployment remain future work.
+
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A["Synthetic delivery data"] --> B["Data validation and DVC versioning"]
+    B --> C["Initial training and champion selection"]
+    C --> D["Local champion artifact"]
+    E["Incoming demo features"] --> F["Drift monitoring"]
+    F --> G{"Drift detected?"}
+    G -->|No| H["Retain champion"]
+    G -->|Yes| I["Wait for labels"]
+    I --> J["Train challenger"]
+    J --> K{"Pass both validation gates?"}
+    K -->|No| L["Record rejection in MLflow"]
+    K -->|Yes| M["Update local champion"]
+    M --> N["Register and synchronize MLflow alias"]
+    N --> O["Explicit release gate"]
+    D --> P["Export and Docker build"]
+    O --> P
+    P --> Q["FastAPI predictions"]
+```
+
+Dagster orchestrates the demonstration from monitoring through registry
+synchronization. Container export, build, and startup are explicit commands.
+
+## Local deployment
+
+This project runs locally using open-source tools. No paid cloud account
+or LLM API is required.
+
+| Component | Local access |
+|---|---|
+| Containerized prediction API | http://127.0.0.1:8011/docs |
+| Dagster | http://127.0.0.1:3000 |
+| Drift reports | Generated HTML files in `reports/` |
+| MLflow metadata | SQLite database in `storage/` |
+| DVC remote | User-configured local directory |
+
+Local services require the computer and their processes to remain running.
+The development setup is not a public hosted service.
+
+Cloud deployment is outside the current project scope.
