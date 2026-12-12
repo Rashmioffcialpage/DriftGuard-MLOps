@@ -26,7 +26,7 @@ def main():
         try:
             request("/health")
             break
-        except (URLError, TimeoutError):
+        except (URLError, OSError):
             if attempt == 29:
                 raise SystemExit("Container did not become ready.")
             time.sleep(1)
