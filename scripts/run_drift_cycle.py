@@ -34,6 +34,7 @@ def main():
     run("driftguard.label_demo_batch")
     run("driftguard.retrain")
     run("driftguard.track_retraining")
+    run("driftguard.sync_registry")
 
     report = json.loads(
         (ROOT / "reports/retraining_latest.json").read_text()
