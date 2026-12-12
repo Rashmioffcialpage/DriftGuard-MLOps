@@ -1,0 +1,43 @@
+{
+  "batch_sha256": "9345f8eb8ecace1ec5a80f4483564f4b44bd1ff29d624736ce8c05e345ee15b8",
+  "synthetic_labels": true,
+  "training_rows": 7700,
+  "incoming_training_rows": 700,
+  "comparisons": {
+    "historical_validation": {
+      "rows": 1500,
+      "champion": {
+        "roc_auc": 0.9608769716538015,
+        "f1": 0.8768267223382046,
+        "accuracy": 0.882
+      },
+      "candidate": {
+        "roc_auc": 0.9609161730850101,
+        "f1": 0.876997915218902,
+        "accuracy": 0.882
+      },
+      "gate_passed": true
+    },
+    "incoming_validation": {
+      "rows": 300,
+      "champion": {
+        "roc_auc": 0.9610187110187111,
+        "f1": 0.9311926605504587,
+        "accuracy": 0.9
+      },
+      "candidate": {
+        "roc_auc": 0.960960960960961,
+        "f1": 0.9311926605504587,
+        "accuracy": 0.9
+      },
+      "gate_passed": false
+    }
+  },
+  "candidate_artifact": "retrained-logistic-5074da7f18094f2b9da433343147e673.joblib",
+  "candidate_sha256": "19b7a7453cce737f2737e40bb3f2868611c2cfc089a6c6c7180ca04d1d1b4dbf",
+  "champion_before_sha256": "89ae5733240598ae228c0346ee4e2750bdc114b40ae0de9fb280daa8b05d7ae0",
+  "promoted": false,
+  "final_test_evaluated": false,
+  "promotion_target": "local_champion_pointer",
+  "mlflow_registry_synchronized": false
+}

@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "label_source": "simulated_delivery_outcomes",
+  "label_seed": 900,
+  "feature_batch_sha256": "a29be80447afe88d7afd9f1c21b4a5c920b80c80a50ba5b652c73856148de42a",
+  "labeled_batch_sha256": "9345f8eb8ecace1ec5a80f4483564f4b44bd1ff29d624736ce8c05e345ee15b8",
+  "rows": 1000,
+  "late_rate": 0.722,
+  "ready_for_retraining": true
+}

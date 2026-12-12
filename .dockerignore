@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements-serving.txt
+!src/
+!src/driftguard/
+!src/driftguard/*.py
+!release/
+!release/models/
+!release/models/*
+!release/manifest.json

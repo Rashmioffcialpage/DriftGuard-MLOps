@@ -1,0 +1,43 @@
+{
+  "reference_rows": 7000,
+  "current_rows": 1000,
+  "drift_detected": false,
+  "columns": {
+    "distance_km": {
+      "method": "KS with minimum effect size",
+      "statistic": 0.026857142857142857,
+      "p_value": 0.5464288550945449,
+      "drift": false
+    },
+    "package_weight_kg": {
+      "method": "KS with minimum effect size",
+      "statistic": 0.042714285714285705,
+      "p_value": 0.08034126904041393,
+      "drift": false
+    },
+    "warehouse_load": {
+      "method": "KS with minimum effect size",
+      "statistic": 0.03142857142857147,
+      "p_value": 0.3477231530313844,
+      "drift": false
+    },
+    "promised_delivery_days": {
+      "method": "total variation distance",
+      "statistic": 0.03185714285714285,
+      "drift": false
+    },
+    "carrier": {
+      "method": "total variation distance",
+      "statistic": 0.016285714285714264,
+      "drift": false
+    },
+    "shipping_mode": {
+      "method": "total variation distance",
+      "statistic": 0.0002857142857143058,
+      "drift": false
+    }
+  },
+  "batch_sha256": "bba1ecb2608510f90115fa6204d58655ec5913dc00acde36cad29974395b09b9",
+  "labels_available": false,
+  "retraining_status": "not_requested"
+}

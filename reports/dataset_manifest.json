@@ -1,0 +1,22 @@
+{
+  "dataset": "synthetic_deliveries_v1",
+  "synthetic": true,
+  "seed": 42,
+  "rows": 10000,
+  "columns": [
+    "order_id",
+    "order_date",
+    "distance_km",
+    "package_weight_kg",
+    "warehouse_load",
+    "promised_delivery_days",
+    "carrier",
+    "shipping_mode",
+    "is_late"
+  ],
+  "late_deliveries": 4642,
+  "late_rate": 0.4642,
+  "coverage_start": "2025-01-01T00:00:00",
+  "coverage_end": "2026-02-21T15:00:00",
+  "sha256": "32dab73fb5c1cd900467bf11573ceaccc2d99c74ff39a516adae0b1a72349f9d"
+}

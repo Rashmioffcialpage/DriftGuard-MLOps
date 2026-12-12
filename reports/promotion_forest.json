@@ -1,0 +1,38 @@
+{
+  "source_sha256": "32dab73fb5c1cd900467bf11573ceaccc2d99c74ff39a516adae0b1a72349f9d",
+  "split_rows": {
+    "train": 7000,
+    "validation": 1500,
+    "test": 1500
+  },
+  "features": [
+    "distance_km",
+    "package_weight_kg",
+    "warehouse_load",
+    "promised_delivery_days",
+    "carrier",
+    "shipping_mode"
+  ],
+  "threshold": 0.5,
+  "minimum_roc_auc": 0.85,
+  "minimum_f1": 0.75,
+  "champion_validation": {
+    "roc_auc": 0.9608769716538015,
+    "f1": 0.8768267223382046,
+    "accuracy": 0.882
+  },
+  "candidate_validation": {
+    "roc_auc": 0.955055559119322,
+    "f1": 0.8783216783216783,
+    "accuracy": 0.884
+  },
+  "candidate_type": "forest",
+  "candidate_artifact": "forest-8e7af82e4eab4528a47cc80209115172.joblib",
+  "promoted": false,
+  "active_champion": {
+    "model_type": "logistic",
+    "artifact": "logistic-aa99c17aac074ec18ef7644c5c8fd62d.joblib",
+    "source_sha256": "32dab73fb5c1cd900467bf11573ceaccc2d99c74ff39a516adae0b1a72349f9d"
+  },
+  "final_test_evaluated": false
+}
