@@ -206,7 +206,3 @@ or LLM API is required.
 | MLflow metadata | SQLite database in `storage/` |
 | DVC remote | User-configured local directory |
 
-Local services require the computer and their processes to remain running.
-The development setup is not a public hosted service.
-
-Cloud deployment is outside the current project scope.
