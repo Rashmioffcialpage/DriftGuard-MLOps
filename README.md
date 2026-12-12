@@ -108,6 +108,16 @@ may differ from the project's retraining decision.
 
 Feature drift indicates changed inputs; it does not prove accuracy loss.
 
+
+
+<img width="1470" height="852" alt="Screenshot 2026-12-12 at 12 11 17 AM" src="https://github.com/user-attachments/assets/72e7551f-d1d6-485f-b109-18079776ef51" />
+
+<img width="1470" height="852" alt="Screenshot 2026-12-12 at 12 11 43 AM" src="https://github.com/user-attachments/assets/63ce45fa-3d7d-493e-aff8-1dae8cbe78ad" />
+<img width="1470" height="852" alt="Screenshot 2026-12-12 at 12 11 56 AM" src="https://github.com/user-attachments/assets/40aaff60-ccdd-4214-b30b-db29f51a4af3" />
+
+
+
+
 ## Serve predictions
 
 ```bash
